@@ -1,0 +1,13 @@
+{
+  "version": "IS00127-distort01-31manual",
+  "grid_zyx": [
+    70,
+    189,
+    403
+  ],
+  "reference_sha256": "f4d348cca0178d0d902b1acef20bcab92b1288616604e59a8d5498133b9f130f",
+  "files": {
+    "template.npz": "634c4feed36c374ee39a9f73e87af7a9d8b1e1bc64f389a9d79e61bf409b60d4",
+    "glomeruli.csv": "ec5a3b0d91db597393f2341d8c7b7947eaea86fa4cdb50972982121d5c881e95"
+  }
+}

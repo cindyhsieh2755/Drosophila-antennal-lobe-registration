@@ -1,0 +1,2 @@
+# Atlas verification checks the exact file bytes on every platform.
+src/al_segment/atlas/glomeruli.csv -text

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Please cite AL-segment and the source datasets described in THIRD_PARTY_NOTICES.md."
+title: "AL-segment"
+type: software
+repository-code: "https://github.com/cindyhsieh2755/Drosophila-antennal-lobe-registration"
+version: "0.6.0"
+authors:
+  - name: "AL-segment contributors"
+license: MIT
+abstract: "Atlas-guided segmentation of Drosophila antennal lobes with Fiji exports. The bundled reference data are licensed separately under CC BY 4.0."
+references:
+  - type: article
+    authors:
+      - name: "Schlegel et al."
+    title: "Information flow, cell types and stereotypy in a full olfactory connectome"
+    journal: eLife
+    year: 2021
+    doi: "10.7554/eLife.66018"
+    notes: "Supplementary file 12, PN-based glomerular meshes."
+  - type: article
+    authors:
+      - name: "Scheffer et al."
+    title: "A connectome and analysis of the adult Drosophila central brain"
+    journal: eLife
+    year: 2020
+    doi: "10.7554/eLife.57443"
+  - type: software
+    title: "hemibrainr"
+    authors:
+      - family-names: Bates
+        given-names: Alexander Shakeel
+      - family-names: Jefferis
+        given-names: Gregory
+    year: 2020
+    url: "https://github.com/natverse/hemibrainr"
+  - type: article
+    authors:
+      - name: "Meissner et al."
+    title: "A split-GAL4 driver line resource for Drosophila neuron types"
+    journal: eLife
+    year: 2025
+    doi: "10.7554/eLife.98405.3"

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "al-segment"
+version = "0.6.0"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "DATA_LICENSE.md", "THIRD_PARTY_NOTICES.md", "CITATION.cff"]
+description = "Atlas-guided Drosophila antennal lobe segmentation for Fiji"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.11", "tifffile>=2023.7", "pillow>=10", "torch>=2.2"]
+
+[project.urls]
+Repository = "https://github.com/cindyhsieh2755/Drosophila-antennal-lobe-registration"
+Issues = "https://github.com/cindyhsieh2755/Drosophila-antennal-lobe-registration/issues"
+
+[project.scripts]
+al-segment = "al_segment.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"al_segment.atlas" = ["*.npz", "*.csv", "*.json"]
+"al_segment.export" = ["*.java"]
